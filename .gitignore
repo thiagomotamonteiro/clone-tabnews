@@ -1,1 +1,5 @@
 .next
+package-lock.json
+package.json
+pages/
+.gitignore
