@@ -1,0 +1,8 @@
+# Arquivo pricipal
+root = true
+# As regras são para todos os arquivos do projeto
+[*]
+# Tipo de identação tanto para espaço quanto para tab
+indent_style = space
+# Quantidade de espaço
+indent_size = 2
